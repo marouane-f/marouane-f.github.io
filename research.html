@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Research | Marouane Felloussi</title>
+  <link rel="stylesheet" href="./files/bootstrap.min.css">
+  <link rel="stylesheet" href="./files/mdb.min.css">
+  <link rel="stylesheet" href="./files/bootstrap-table.min.css">
+  <link rel="stylesheet" href="./files/academicons.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons">
+  <link rel="stylesheet" href="./files/jekyll-pygments-themes-github.css" id="highlight_theme_light">
+  <link rel="stylesheet" href="./files/jekyll-pygments-themes-native.css" media="none" id="highlight_theme_dark">
+  <link rel="stylesheet" href="./files/main.css">
+  <link rel="stylesheet" href="./files/overrides.css">
+  <style>
+    .icon svg { width: 1.1em; height: 1.1em; fill: currentColor; vertical-align: middle; }
+    .theme-toggle {
+      border: none;
+      background: transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      padding: 0;
+      cursor: pointer;
+      color: inherit;
+    }
+    #light-toggle .theme-icon {
+      display: none;
+      width: 1.2rem;
+      height: 1.2rem;
+      transform: translateY(3px);
+    }
+    #light-toggle .theme-icon--sun { filter: brightness(0) invert(1); }
+    #light-toggle .theme-icon--moon { display: inline-block; }
+    html[data-theme="dark"] #light-toggle .theme-icon--moon { display: none; }
+    html[data-theme="dark"] #light-toggle .theme-icon--sun { display: inline-block; }
+    .publications .author { font-style: italic; font-weight: 300; font-size: 0.85rem; }
+    .publications .date { font-size: 0.75rem; }
+  </style>
+  <link rel="canonical" href="https://marouane-f.github.io/research.html">
+  <script src="./files/theme.js.download?v=2"></script>
+  <script src="./files/dark_mode.js.download?v=2"></script>
+</head>
+<body class="fixed-top-nav sticky-bottom-footer">
+  <header>
+    <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top">
+      <div class="container">
+        <a class="navbar-brand title font-weight-lighter" href="index.html"><span class="font-weight-bold">Marouane&nbsp;</span><span class="font-weight-bold">Felloussi&nbsp;</span></a>
+        <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar top-bar"></span>
+          <span class="icon-bar middle-bar"></span>
+          <span class="icon-bar bottom-bar"></span>
+        </button>
+        <div class="collapse navbar-collapse text-right" id="navbarNav">
+          <ul class="navbar-nav ml-auto flex-nowrap">
+            <li class="nav-item"><a class="nav-link" href="index.html">about</a></li>
+            <li class="nav-item active"><a class="nav-link" href="research.html">research<span class="sr-only">(current)</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="teaching.html">teaching</a></li>
+            <li class="nav-item"><a class="nav-link" href="links.html">resources</a></li>
+            <li class="toggle-container">
+              <button id="light-toggle" class="theme-toggle" title="Change theme" type="button" aria-pressed="false">
+                <img class="theme-icon theme-icon--moon" src="./files/icons/moon-solid-full.svg" alt="Moon icon">
+                <img class="theme-icon theme-icon--sun" src="./files/icons/sun-solid-full.svg" alt="Sun icon">
+                <span class="sr-only">Toggle theme</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <progress id="progress" value="0">
+      <div class="progress-container">
+        <span class="progress-bar"></span>
+      </div>
+    </progress>
+  </header>
+
+  <div class="container mt-5">
+    <div class="post">
+      <header class="post-header">
+        <h1 class="post-title">Research</h1>
+      </header>
+      <article>
+        <section id="papers" class="mt-5">
+          <h2>Papers</h2>
+          <div class="publications">
+            <div style="font-size: 0.9rem; color: #999; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 2rem; margin-bottom: 1rem; font-weight: 500;">Manuscripts <span style="font-size: 0.75rem; color: #999; text-transform: none; letter-spacing: normal; font-weight: 400;">(available on request)</span></div>
+            <ol class="bibliography">
+
+              <li>
+                <div class="title">Exploiting Implied Rows in Branch-Cut-and-Price for Job-Shop Scheduling</div>
+                <div class="author">Marouane Felloussi, João Dionísio</div>
+                <div style="font-size: 0.8rem; color: #666; margin-top: 0.35rem; line-height: 1.4;">Reduced Master · Antichains · Strong Branching · Primal Heuristics · Chvátal–Gomory Cuts · Scheduling</div>
+              </li>
+
+              <li>
+                <div class="title">Steepest-Edge Pricing in Column Generation via Linear Minimization Oracles</div>
+                <div class="author">Marouane Felloussi</div>
+                <div style="font-size: 0.8rem; color: #666; margin-top: 0.35rem; line-height: 1.4;">Column Generation · Steepest-edge Rule · Integral Polytopes · Dinkelbach Algorithm · Frank-Wolfe Algorithm</div>
+              </li>
+
+              <li>
+                <div class="title">EnergySched.jl: A Unified Branch-and-Cut Framework for Energy-Aware Scheduling</div>
+                <div class="author">Marouane Felloussi, Xavier Delorme, Paolo Gianessi</div>
+                <div style="font-size: 0.8rem; color: #666; margin-top: 0.35rem; line-height: 1.4;">Branch and Cut · Shop Scheduling · Valid Inequalities · Scientific Software · OR in Energy</div>
+              </li>
+
+            </ol>
+            <div style="font-size: 0.9rem; color: #999; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 2rem; margin-bottom: 1rem; font-weight: 500;">Published</div>
+            <ol class="bibliography">
+
+              <li>
+                <div class="title">Branch and Price for a variant of the Job-Shop Scheduling Problem</div>
+                <div class="author">Marouane Felloussi, Mohammed Ghannam, João Dionísio, Paolo Gianessi, Xavier Delorme</div>
+                <div style="font-size: 0.9rem; color: var(--global-paper-color); margin-top: 0.5rem; line-height: 1.8;">Combinatorial Optimization – Lecture Notes in Computer Science <span class="date">(October 2026)</span> <a class="paper-link" href="files/preprints/ISCO_LNCS_26.pdf" target="_blank" rel="noopener">preprint</a> <a class="paper-link" href="https://github.com/marouane-f/branchprice_jssp" target="_blank" rel="noopener">code</a> </div>
+                <div style="font-size: 0.8rem; color: #666; margin-top: 0.35rem; line-height: 1.4;">Branch and Price · Integrality Property · Hybrid Branching · Propagation · Primal Heuristics </div>
+              </li>
+
+              <li>
+                <div class="title">A Branch and Cut Algorithm for Energy-Aware Job-Shop Scheduling</div>
+                <div class="author">Marouane Felloussi, Xavier Delorme, Paolo Gianessi</div>
+                <div style="font-size: 0.9rem; color: var(--global-paper-color); margin-top: 0.5rem; line-height: 1.8;">European Journal of Operational Research <span class="date">(April 2026)</span> <a class="paper-link" href="https://doi.org/10.1016/j.ejor.2026.04.018" target="_blank" rel="noopener">paper</a> </div>
+                <div style="font-size: 0.8rem; color: #666; margin-top: 0.35rem; line-height: 1.4;">Branch and Cut · Minimal Covers · Extremal Graphs · Valid Inequalities · OR in Energy</div>
+              </li>
+
+              <li>
+                <div class="title">A Period-Indexed Model for Minimizing Energy Cost in a Job-Shop Scheduling Problem</div>
+                <div class="author">Marouane Felloussi, Xavier Delorme, Paolo Gianessi</div>
+                <div style="font-size: 0.9rem; color: var(--global-paper-color); margin-top: 0.5rem; line-height: 1.8;">International Conference on Operations Research and Enterprise Systems <span class="date">(February 2025)</span> <a class="paper-link" href="https://www.scitepress.org/Papers/2025/131812/131812.pdf" target="_blank" rel="noopener">paper</a> <a class="paper-link" href="https://github.com/marouane-f/jssp-energy-cost" target="_blank" rel="noopener">code</a> </div>
+                <div style="font-size: 0.8rem; color: #666; margin-top: 0.35rem; line-height: 1.4;">Mixed Integer Programming · Valid Inequalities · OR in Energy</div>
+              </li>
+
+            </ol>
+          </div>
+        </section>
+        <hr class="section-divider">
+        <section id="talks" class="mt-5">
+          <h2>Talks and Posters</h2>
+          <div style="font-size: 0.9rem; color: #999; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 2rem; margin-bottom: 1rem; font-weight: 500;">Talks</div>
+          <ul class="list-unstyled">
+
+             <li class="mb-3">
+              <strong>[04/05/2026]</strong>
+              <a href="https://isco2026.com.tr/" target="_blank" rel="noopener">ISCO 2026</a>, Kuşadası, Turkey<br>
+              <strong>[14/04/2026]</strong>
+              <a href="https://pms2026.sciencesconf.org/?lang=en" target="_blank" rel="noopener">PMS Workshop 2026</a>, Toulouse, France<br>
+              <em>“Branch and Price for Job-Shop Scheduling with Time-Dependent Costs and Resource Constraints”</em>
+              <a class="paper-link" href="files/slides/slide_isco26.pdf" target="_blank" rel="noopener">slides</a>
+            
+            <!-- </li> -->
+
+            <!-- <li class="mb-3"> -->
+              <!-- <strong>[14/04/2026]</strong> -->
+              <!-- <a href="https://pms2026.sciencesconf.org/?lang=en" target="_blank" rel="noopener">Project And Machine Scheduling Workshop 2026</a>, Toulouse, France<br> -->
+              <!-- <em>“Branch and Price for Job-Shop Scheduling with Time-Dependent Costs and Resource Constraints”</em> -->
+              <!-- <a class="paper-link" href="files/slides/slides_pms26.pdf" target="_blank" rel="noopener">slides</a> -->
+            </li>
+
+
+            <li class="mb-3">
+              <strong>[27/05/2025]</strong>
+              <a href="https://www.zib.de/research/projects/siemens-cooperation" target="_blank" rel="noopener">ZIB-Siemens Workshop 2025</a>, Berlin, Germany<br>
+              <em>“Decomposition approaches for Energy-Aware Scheduling”</em>
+            </li>
+
+            <li class="mb-3">
+              <strong>[26/02/2025]</strong>
+              <a href="https://roadef2025.org/" target="_blank" rel="noopener">ROADEF 2025</a>, Paris, France<br>
+              <em>“A Branch-and-Cut Algorithm for Energy-Aware Job-Shop Scheduling”</em>
+              <a class="paper-link" href="files/slides/slides_roadef25.pdf" target="_blank" rel="noopener">slides</a>
+
+            </li>
+            <li class="mb-3">
+              <strong>[23/02/2025]</strong>
+              <a href="https://icores.scitevents.org/" target="_blank" rel="noopener">ICORES 2025</a>, Porto, Portugal<br>
+              <em>“A Period-Indexed Model for Job-Shop Scheduling under Time-of-Use pricing”</em> 
+              <a class="paper-link" href="files/slides/slides_icores25.pdf" target="_blank" rel="noopener">slides</a>
+            </li>
+          </ul>
+          <div style="font-size: 0.9rem; color: #999; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 2rem; margin-bottom: 1rem; font-weight: 500;">Posters</div>
+          <ul class="list-unstyled">
+            <li class="mb-3">
+              <strong>[19/10/2026]</strong>
+              <a href="https://www.mixedinteger.org/EUROMIP/2026/" target="_blank" rel="noopener">EuroMIP 2026</a>, Rome, Italy<br>
+              <em>“Branch-and-Price for Min-Sum Shop Scheduling with Knapsack Side Constraints”</em>
+            </li>
+            <li class="mb-3">
+              <strong>[30/06/2025]</strong>
+              <a href="https://edsis.universite-lyon.fr/" target="_blank" rel="noopener">Journée Recherche Ecole Doctorale SIS</a>, Saint-Etienne, France<br>
+              <em>“A Branch-and-Cut Algorithm for Energy-Aware Scheduling”</em>
+            </li>
+          </ul>
+        </section>
+        <hr class="section-divider">
+        <section id="attendance" class="mt-5">
+          <h2>Event Attendance</h2>
+          <ul class="list-unstyled mt-3">
+            <li class="mb-2"><strong>[05/10/2026]</strong> <a href="https://scipopt.org/" target="_blank" rel="noopener">SCIP annual dev meeting</a>, Berlin, Germany</li>
+            <li class="mb-2"><strong>[25/11/2025]</strong> <a href="https://scipopt.org/" target="_blank" rel="noopener">SCIP annual dev meeting</a>, Berlin, Germany</li>
+            <li class="mb-2"><strong>[01/07/2025]</strong> <a href="https://www.mixedinteger.org/EUROMIP/2025/" target="_blank" rel="noopener">EuroMIP 2025</a>, Clermont-Ferrand, France</li>
+            <li class="mb-2"><strong>[16/09/2024]</strong> <a href="https://co-at-work.zib.de/" target="_blank" rel="noopener">CO@Work 2024</a>, Berlin, Germany</li>
+            <li class="mb-2"><strong>[04/03/2024]</strong> <a href="https://roadef2024.sciencesconf.org/" target="_blank" rel="noopener">ROADEF 2024</a>, Amiens, France</li>
+          </ul>
+        </section>
+        <hr class="section-divider">
+        <section id="service" class="mt-5">
+          <h2>Academic Service</h2>
+          <ul class="list-unstyled mt-3">
+            <li class="mb-2">Reviewer for <a href="https://pubsonline.informs.org/journal/IJOC" target="_blank" rel="noopener">INFORMS Journal on Computing</a></li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </div>
+
+  <footer class="sticky-bottom mt-5">
+    <div class="container">
+      <script src="./files/jquery.min.js.download"></script>
+      <script src="./files/bootstrap.bundle.min.js.download"></script>
+      <script src="./files/mdb.min.js.download"></script>
+      <script defer src="./files/masonry.pkgd.min.js.download"></script>
+      <script defer src="./files/imagesloaded.pkgd.min.js.download"></script>
+      <script defer src="./files/masonry.js.download" type="text/javascript"></script>
+      <script defer src="./files/medium-zoom.min.js.download"></script>
+      <script defer src="./files/zoom.js.download"></script>
+      <script defer src="./files/bootstrap-table.min.js.download"></script>
+      <script src="./files/no_defer.js.download"></script>
+      <script defer src="./files/common.js.download"></script>
+      <script defer src="./files/copy_code.js.download" type="text/javascript"></script>
+      <script type="text/javascript">window.MathJax={tex:{tags:"ams"}};</script>
+      <script defer type="text/javascript" id="MathJax-script" src="./files/tex-mml-chtml.js.download"></script>
+      <script type="text/javascript">
+        function progressBarSetup() {
+          if ('max' in document.createElement('progress')) {
+            initializeProgressElement();
+            $(document).on('scroll', function () { progressBar.attr({ value: getCurrentScrollPosition() }); });
+            $(window).on('resize', initializeProgressElement);
+          } else {
+            resizeProgressBar();
+            $(document).on('scroll', resizeProgressBar);
+            $(window).on('resize', resizeProgressBar);
+          }
+        }
+        function getCurrentScrollPosition() { return $(window).scrollTop(); }
+        function initializeProgressElement() {
+          let navHeight = $('#navbar').outerHeight(true);
+          $('body').css({ 'padding-top': navHeight });
+          $('.progress-container').css({ 'padding-top': navHeight });
+          progressBar.css({ top: navHeight });
+          progressBar.attr({ max: getDistanceToScroll(), value: getCurrentScrollPosition() });
+        }
+        function getDistanceToScroll() { return $(document).height() - $(window).height(); }
+        function resizeProgressBar() { progressBar.css({ width: getWidthPercentage() + '%' }); }
+        function getWidthPercentage() { return getCurrentScrollPosition() / getDistanceToScroll() * 100; }
+        const progressBar = $('#progress');
+        window.onload = function () { setTimeout(progressBarSetup, 50); };
+      </script>
+    </div>
+      <script src="./files/last-updated.js"></script>
+    </footer>
+</body>
+</html>

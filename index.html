@@ -46,7 +46,7 @@
     html[data-theme="dark"] #light-toggle .theme-icon--sun { display: inline-block; }
     /* Footer appearance is controlled centrally in files/overrides.css */
   </style>
-  <link rel="canonical" href="https://example.com/">
+  <link rel="canonical" href="https://marouane-f.github.io/">
   <script src="./files/theme.js.download?v=2"></script>
   <script src="./files/dark_mode.js.download?v=2"></script>
 </head>
@@ -63,6 +63,7 @@
         <div class="collapse navbar-collapse text-right" id="navbarNav">
           <ul class="navbar-nav ml-auto flex-nowrap">
             <li class="nav-item active"><a class="nav-link" href="index.html">about<span class="sr-only">(current)</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="research.html">research</a></li>
             <li class="nav-item"><a class="nav-link" href="teaching.html">teaching</a></li>
             <li class="nav-item"><a class="nav-link" href="links.html">resources</a></li>
             <li class="toggle-container">
@@ -106,180 +107,53 @@
       <article>
 <br>
         <div class="clearfix">
-          <p>I am a final year Ph.D. student at <a href="https://limos.fr/">LIMOS Research Lab</a> and <a href="https://www.mines-stetienne.fr/"> Mines St-Etienne </a>, and I am grateful to be advised by <i>Xavier Delorme</i> and <i>Paolo Gianessi</i>.</p>
-          <p>My research interests lie in combinatorial optimization and integer
-            programming (linear and convex nonlinear), with a particular focus on
-            <strong>decomposition methods</strong>. Application areas include energy-aware
-            optimization in production systems, particularly the interaction between scheduling
-            and knapsack-type structures. I am also broadly interested in graph theory.</p>
+          <p>I am a researcher in the <a href="https://iol.zib.de/">Interactive
+          Optimization and Learning</a> group at <a
+          href="https://www.zib.de/">Zuse Institute Berlin</a>. <br>I am also
+          completing my Ph.D. at <a href="https://limos.fr/">LIMOS</a> and <a href="https://www.mines-stetienne.fr/">Mines
+          St-Etienne</a>, advised by <i>Xavier
+          Delorme</i> and <i>Paolo Gianessi</i>.</p>
+          <p>I work on exact methods for mixed-integer programming and
+          combinatorial optimization, in particular decomposition methods. I am
+          mostly interested in the combinatorial and polyhedral structure of
+          discrete optimization problems and in how algorithms can exploit this
+          structure to solve larger instances more efficiently. 
+          <br>Application areas include energy-aware scheduling.</p>
         </div>
         <hr class="section-divider">
-        <section id="papers" class="mt-5">
-          <h2>Papers</h2>
-          <div class="publications">
-            <!-- <div style="font-size: 0.9rem; color: #999; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 2rem; margin-bottom: 1rem; font-weight: 500;">Working Papers</div> -->
-            <!-- <ol class="bibliography"> -->
-            <!-- </ol> -->
-            <div style="font-size: 0.9rem; color: #999; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 2rem; margin-bottom: 1rem; font-weight: 500;">Working Papers</div>
-            <ol class="bibliography">
-
-              <li>
-                <div class="row">
-                  <div class="col-sm-2 preview">
-                    <img src="./files/imgs/fw.jpg" class="preview z-depth-1 rounded" alt="paper-placeholder" width="auto" height="auto">
-                  </div>
-                  <div class="col-sm-10">
-                    <div class="title">Steepest-Edge Pricing in Column Generation via Fast Integer Minimization Oracles</div>
-                    <div class="author" style="font-size: 0.95rem"><em>Marouane Felloussi</em></div>
-                    <div style="font-size: 0.8rem; color: #666; margin-top: 2.15rem; line-height: 1.5;">Column Generation · Steepest-edge Rule · Dinkelbach Algorithm · Frank-Wolfe Algorithm</div>
-                  </div>
-                </div>
-              </li>
-
-              <li>
-                <div class="row">
-                  <div class="col-sm-2 preview">
-                    <img src="./files/imgs/jobshop6x6.png" class="preview z-depth-1 rounded" alt="paper-placeholder" width="auto" height="auto">
-                  </div>
-                  <div class="col-sm-10">
-                    <div class="title">EnergySched.jl: A Unified Branch-and-Cut Framework for Energy-Aware Scheduling</div>
-                    <div class="author" style="font-size: 0.95rem"><em>Marouane Felloussi</em></div>
-                    <div style="font-size: 0.8rem; color: #666; margin-top: 2.15rem; line-height: 1.5;">Branch and Cut · Scheduling · Scientific Software · OR in Energy</div>
-                  </div>
-                </div>
-              </li>
-              
-              <li>
-                <div class="row">
-                  <div class="col-sm-2 preview">
-                    <img src="./files/imgs/undecided.jpg" class="preview z-depth-1 rounded" alt="" width="auto" height="auto">
-                  </div>
-                  <div class="col-sm-10">
-                    <div class="title">Generic Branch-Cut-and-Price for Knapsack-Constrained Minsum Scheduling</div>
-                    <div class="author" style="font-size: 0.95rem"><em>Marouane Felloussi</em></div>
-                    <div style="font-size: 0.8rem; color: #666; margin-top: 2.15rem; line-height: 1.5;">Branch and Price · Cutting Planes · Stable Sets · Maximal Cliques · Strong Branching · Scheduling </div>
-                  </div>
-                </div>
-              </li>
-
-            </ol>
-            <div style="font-size: 0.9rem; color: #999; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 2rem; margin-bottom: 1rem; font-weight: 500;">Published</div>
-            <ol class="bibliography">
-              
-              <li>
-                <div class="row">
-                  <div class="col-sm-2 preview">
-                    <img src="./files/imgs/bp.png" class="preview z-depth-1 rounded" alt="paper-placeholder" width="auto" height="auto">
-                  </div>
-                  <div class="col-sm-10">
-                    <div class="title">Branch and Price for a variant of the Job-Shop Scheduling Problem</div>
-                    <div class="author" style="font-size: 0.95rem"><em>Marouane Felloussi</em>, Mohammed Ghannam, João Dionísio, Paolo Gianessi, Xavier Delorme</div>
-                    <div style="font-size: 0.9rem; color: var(--global-paper-color); margin-top: 0.5rem; line-height: 1.8;"><i>Combinatorial Optimization -- Lecture Notes in Computer Science</i> <a class="paper-link" href="files/preprints/ISCO_LNCS_26.pdf" target="_blank" rel="noopener">preprint</a> <a class="paper-link" href="https://github.com/marouane-f/branchprice_jssp" target="_blank" rel="noopener">code</a> </div>
-                    <div style="font-size: 0.8rem; color: #666; margin-top: 0.35rem; line-height: 1.4;">Branch and Price · Integrality Property · Hybrid Branching · Propagation · Primal Heuristics </div>
-                  </div>
-                </div>
-              </li>
-              
-              <li>
-                <div class="row">
-                  <div class="col-sm-2 preview">
-                    <img src="./files/imgs/mincover.jpeg" class="preview z-depth-1 rounded" alt="paper-placeholder" width="auto" height="auto">
-                  </div>
-                  <div class="col-sm-10">
-                    <div class="title">A Branch and Cut Algorithm for Energy-Aware Job-Shop Scheduling</div>
-                    <div class="author" style="font-size: 0.95rem"><em>Marouane Felloussi</em>, Paolo Gianessi, Xavier Delorme</div>
-                    <div style="font-size: 0.9rem; color: var(--global-paper-color); margin-top: 0.5rem; line-height: 1.8;"><i>European Journal of Operational Research </i> <a class="paper-link" href="https://doi.org/10.1016/j.ejor.2026.04.018" target="_blank" rel="noopener">paper</a> </div>
-                    <div style="font-size: 0.8rem; color: #666; margin-top: 0.35rem; line-height: 1.4;">Branch and Cut · Minimal Covers · Extremal Graphs · Valid Inequalities · OR in Energy</div>
-                  </div>
-                </div>
-              </li>
-
-              <li>
-                <div class="row">
-                  <div class="col-sm-2 preview">
-                    <img src="./files/imgs/validineq.jpeg" class="preview z-depth-1 rounded" alt="paper-placeholder" width="auto" height="auto">
-                  </div>
-                  <div class="col-sm-10">
-                    <div class="title">A Period-Indexed Model for Minimizing Energy Cost in a Job-Shop Scheduling Problem</div>
-                    <div class="author" style="font-size: 0.95rem"><em>Marouane Felloussi</em>, Xavier Delorme, Paolo Gianessi</div>
-                    <div style="font-size: 0.9rem; color: var(--global-paper-color); margin-top: 0.5rem; line-height: 1.8;"><i>International Conference on Operations Research and Enterprise Systems 2025 </i> <a class="paper-link" href="https://www.scitepress.org/Papers/2025/131812/131812.pdf" target="_blank" rel="noopener">paper</a> </div>
-                    <div style="font-size: 0.8rem; color: #666; margin-top: 0.35rem; line-height: 1.4;">Mixed Integer Programming · Valid Inequalities · OR in Energy</div>
-                  </div>
-                </div>
-              </li>
-
-
-            </ol>
-          </div>
-        </section>
-        <hr class="section-divider">
-        <section id="talks" class="mt-5">
-          <h2>Conference and Workshop Talks</h2>
-          <ul class="list-unstyled mt-3">
-
-             <li class="mb-3">
-              <strong>[04/05/2026]</strong>
-              <a href="https://isco2026.com.tr/" target="_blank" rel="noopener">ISCO 2026</a>, Kuşadası, Turkey<br>
-              <strong>[14/04/2026]</strong>
-              <a href="https://pms2026.sciencesconf.org/?lang=en" target="_blank" rel="noopener">PMS Workshop 2026</a>, Toulouse, France<br>
-              <em>“Branch and Price for Job-Shop Scheduling with Time-Dependent Costs and Resource Constraints”</em>
-              <a class="paper-link" href="files/slides/slide_isco26.pdf" target="_blank" rel="noopener">slides</a>
-            
-            <!-- </li> -->
-
-            <!-- <li class="mb-3"> -->
-              <!-- <strong>[14/04/2026]</strong> -->
-              <!-- <a href="https://pms2026.sciencesconf.org/?lang=en" target="_blank" rel="noopener">Project And Machine Scheduling Workshop 2026</a>, Toulouse, France<br> -->
-              <!-- <em>“Branch and Price for Job-Shop Scheduling with Time-Dependent Costs and Resource Constraints”</em> -->
-              <!-- <a class="paper-link" href="files/slides/slides_pms26.pdf" target="_blank" rel="noopener">slides</a> -->
-            </li>
-
-
-            <li class="mb-3">
-              <strong>[27/05/2025]</strong>
-              <a href="https://www.zib.de/research/projects/siemens-cooperation" target="_blank" rel="noopener">ZIB-Siemens Workshop 2025</a>, Berlin, Germany<br>
-              <em>“Decomposition approaches for Energy-Aware Scheduling”</em>
-            </li>
-
-            <li class="mb-3">
-              <strong>[26/02/2025]</strong>
-              <a href="https://roadef2025.org/" target="_blank" rel="noopener">ROADEF 2025</a>, Paris, France<br>
-              <em>“A Branch-and-Cut Algorithm for Energy-Aware Job-Shop Scheduling”</em>
-              <a class="paper-link" href="files/slides/slides_roadef25.pdf" target="_blank" rel="noopener">slides</a>
-
-            </li>
-            <li class="mb-3">
-              <strong>[23/02/2025]</strong>
-              <a href="https://icores.scitevents.org/" target="_blank" rel="noopener">ICORES 2025</a>, Porto, Portugal<br>
-              <em>“A Period-Indexed Model for Job-Shop Scheduling under Time-of-Use pricing”</em> 
-              <a class="paper-link" href="files/slides/slides_icores25.pdf" target="_blank" rel="noopener">slides</a>
-            </li>
-          </ul>
-        </section>
-        <hr class="section-divider">
-        <section id="attendance" class="mt-5">
-          <h2>Event Attendance</h2>
-          <ul class="list-unstyled mt-3">
-            <li class="mb-2"><strong>[19/10/2026]</strong> <a href="https://www.mixedinteger.org/EUROMIP/2026/" target="_blank" rel="noopener">EuroMIP 2026</a>, Rome, Italy</li>
-            <li class="mb-2"><strong>[05/10/2026]</strong> <a href="https://scipopt.org/" target="_blank" rel="noopener">SCIP annual dev meeting</a>, Berlin, Germany</li>
-            <li class="mb-2"><strong>[30/06/2025]</strong> <a href="https://edsis.universite-lyon.fr/" target="_blank" rel="noopener">Journée Recherche Ecole Doctorale SIS</a>, Saint-Etienne, France
-            <a class="paper-link" href="files/slides/poster_branchcut-energy-jssp.pdf" target="_blank" rel="noopener">poster</a>
-            </li>
-            <li class="mb-2"><strong>[25/11/2025]</strong> <a href="https://scipopt.org/" target="_blank" rel="noopener">SCIP annual dev meeting</a>, Berlin, Germany</li>
-            <li class="mb-2"><strong>[01/08/2025]</strong> <a href="https://www.mixedinteger.org/EUROMIP/2025/" target="_blank" rel="noopener">EuroMIP 2025</a>, Clermont-Ferrand, France</li>
-            <li class="mb-2"><strong>[16/09/2024]</strong> <a href="https://co-at-work.zib.de/" target="_blank" rel="noopener">CO@Work 2024</a>, Berlin, Germany</li>
-            <li class="mb-2"><strong>[04/03/2024]</strong> <a href="https://roadef2024.sciencesconf.org/" target="_blank" rel="noopener">ROADEF 2024</a>, Amiens, France</li>
-          </ul>
-        </section>
       </article>
   		<div class="social">
+			<div class="contact-note mb-3">Feel free to get in touch about research or possible collaborations.</div>
 			<div class="contact-icons">
-				<a href="mailto:name.lastname@uca.fr" title="Email" aria-label="Email"><i class="fa fa-envelope"></i></a>
+        <a id="email-link" href="mailto:felloussi@zib.de" data-tip="felloussi@zib.de" aria-label="Copy email address"><i class="fa fa-envelope"></i></a>
 				<a href="https://github.com/marouane-f" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
 				<a href="https://www.linkedin.com/in/f-marouane/" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
 				<a href="https://marouanefl.bsky.social" title="BlueSky" aria-label="BlueSky" target="_blank" rel="noopener"><i class="fa-brands fa-bluesky"></i></a>
-			</div>
-		</div>
+			<span id="email-status" class="sr-only" role="status"></span>
+<script>
+  (function () {
+    const link = document.getElementById('email-link');
+    const icon = link.querySelector('i');
+    const status = document.getElementById('email-status');
+    const address = link.dataset.tip;
+    let timer;
+    function show(copied) {
+      link.classList.toggle('copied', copied);
+      icon.classList.toggle('fa-check', copied);
+      icon.classList.toggle('fa-envelope', !copied);
+      link.dataset.tip = copied ? 'Copied!' : address;
+      status.textContent = copied ? 'Email address copied' : '';
+    }
+    link.addEventListener('click', async function (e) {
+      e.preventDefault();
+      try { await navigator.clipboard.writeText(address); }
+      catch (err) { window.location.href = link.href; return; }
+      show(true);
+      clearTimeout(timer);
+      timer = setTimeout(() => show(false), 1500);
+    });
+  })();
+</script>
 
   <footer class="sticky-bottom mt-5">
     <div class="container">
